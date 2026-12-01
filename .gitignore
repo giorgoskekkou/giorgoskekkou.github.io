@@ -6,4 +6,5 @@ archive/
 
 
 # Specific files
+.DS_Store
 todo.md
